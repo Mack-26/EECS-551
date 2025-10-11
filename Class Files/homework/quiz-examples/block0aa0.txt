@@ -1,0 +1,6 @@
+0. S3.2 If square matrix $\A$ has rank 4, then what is the rank of
+   $\B = \bmat \0 & \A' \\ \A & \0 \emat$?
+... Matrix $\A$ has exactly 4 linearly independent columns (and rows),
+    so matrix $\A'$ also has 4 linearly independent columns.
+    Thus $\B$ has exactly $4+4=8$ linearly independent columns.
+= 8

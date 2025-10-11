@@ -1,0 +1,14 @@
+0. S2.5 Which of the following statements are true:
+... In this case there are explanations after each answer,
+    but more often we just put a global explanation here.
+[ ] If $\A$ is a wide matrix then $\A' \A$ is positive definite
+... no, $\A$ must have full column rank for $\A' \A$ to be positive definite
+[*] The matrix
+    $\bmat 1 & 2 & -3 \\ 2 & 4 & -6 \\ -3 & -6 & 9 \emat$
+    is positive semidefinite
+... yes, because $\A = \x\x'$ for $\x = (1, 2, -3)$
+[*] If matrix $\A$ has full row rank then $\A \A'$ is positive definite.
+... yes, because A'A is Hermitian and full row rank
+[*] For any matrix $\A$, the matrix $\A \A'$  is always positive semidefinite.
+... yes, because $x'A'Ax = \|A x\|^2 \geq 0$.
+[ ] None of these.

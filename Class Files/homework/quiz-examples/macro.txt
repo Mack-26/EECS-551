@@ -1,0 +1,17 @@
+0. S0.0 This "problem" serves simply to illustrate LaTeX shortcuts.
+   Compare the .txt file to the Canvas quiz to see how they work.
+[ ] Subscripts and superscripts $a_{ij}, x^2$
+[ ] Capital bold letters for matrices $\A, \B, \ldots, \Z$
+[ ] Small bold letters for vectors $\a, \b, \ldots, \z$
+[ ] Bold 0 and 1 for vectors $\0, \1$
+[ ] Compact SVD components $\Ur, \Uz, \Vr, \Vz$
+[ ] LS estimate $\xh$
+[ ] Greek bold $\Lam, \Om, \bPhi, \Sig$
+[ ] Arrays $\bmat 1 & 2 & 3 \\ 4 & 5 & 6 \emat$
+[ ] Optimization $\argmin{\x}, \argmax{\x}, \min_{\x}, \max_{\x}$
+[ ] Functions $\det, \diag, \dim, \null, \range, \rank, \Span, \trace$
+[ ] Fields $\reals, \complex, \fF$
+[ ] Sets and subspaces $\cC, \cS, \cT, \cV, \cP$
+[ ] Matrix spaces $\CNN, \FNN, \RNN, \CMN, \FMN, \RMN$
+[ ] Euclidean vector spaces $\CM, \FM, \RM, \CN, \FN, \RN$
+[*] Answer: Using these shortcuts saves time compared to typing `$\mathbf{A}$`

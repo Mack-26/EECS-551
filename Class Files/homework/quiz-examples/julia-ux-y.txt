@@ -1,0 +1,13 @@
+0. S4.7 Let $\U$ be an $N \times N$ unitary matrix
+   and let $\y$ be an $N$-dimensional vector.
+   Which is the most computationally efficient Julia code for solving
+   $\argmin{\x} \| \U \x - \y \|_2^2$ ?
+... Because $\U$ is unitary, its inverse is its Hermitian transpose.
+*a) `x = U' * y`
+b) `x = U \ y`
+... Backslash is much slower than (Hermitian) transpose.
+c) `x = inv(U) * y`
+... inv is even slower than backslash
+d) `x = pinv(U) * y`
+... pinv requires an unnecessary SVD
+e) The question cannot be answered with the given information.

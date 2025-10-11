@@ -1,0 +1,15 @@
+0. S2.1 Which of the following condition(s) on a matrix $\A$
+   are necessary for it to have a unitary eigen-decomposition?
+... Being normal is a necessary and sufficient condition.
+    But the problem asks for necessary conditions.
+    When $\A$ has a unitary eigen-decomposition,
+    it must be square and diagonalizable.
+    None of the other conditions are necessary.
+[*] square
+[*] normal
+[*] diagonalizable
+[ ] unitary
+[ ] positive semidefinite
+[ ] positive definite
+[ ] upper triangular
+[ ] diagonal

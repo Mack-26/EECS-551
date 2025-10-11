@@ -1,0 +1,18 @@
+0. S3.4 Write a Julia function `spanbasis(a, b, c, d)`
+   that takes four vectors `a, b, c, d`
+   (of the same dimension) as input,
+   and returns a matrix whose columns form an orthonormal basis
+   for the span of the four vectors.
+   (In practice this likely would be a Julia autograder problem,
+   but we show it here in Canvas quiz format for illustration.)
+... Here is one reasonable answer:
+    ```
+    using LinearAlgebra: svd, Diagonal, rank
+    function spanbasis(a, b, c, d)
+       A = [a b c d]
+       (U,s,_) = svd(A)
+       r = rank(Diagonal(s)) # avoids redundant SVD
+       return U[:,1:r] # Ur
+    end
+    ```
+___
